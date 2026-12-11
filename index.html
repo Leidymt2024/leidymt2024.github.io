@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Leidy Troconis · Desarrolladora Front-End y Automatización con IA</title>
+<meta name="description" content="Portfolio de Leidy Troconis: desarrolladora front-end (React, JavaScript, WordPress) especializada en automatización con IA y Claude Code. Tenerife · Remoto.">
+<meta property="og:title" content="Leidy Troconis · Front-End + IA">
+<meta property="og:description" content="Webs y herramientas que automatizan el trabajo con IA. Proyectos, stack y contacto.">
+<meta property="og:image" content="foto.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#07080a;--bg2:#0e1014;--card:#121419;--line:#23262e;--ink:#f3f5f7;--mut:#9aa1ad;--lime:#c6ff3d;--pink:#ff3dbd;--cyan:#3df5ff;--mono:'JetBrains Mono','DejaVu Sans Mono',monospace}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Sora,'Segoe UI',system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+button,input,textarea{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--lime);outline-offset:3px}
+::selection{background:var(--lime);color:#000}
+.wrap{max-width:1180px;margin:0 auto;padding:0 max(4vw,18px)}
+.mono{font-family:var(--mono)}
+/* fondo: rejilla y halos */
+body::before{content:"";position:fixed;inset:0;z-index:-1;background:
+ radial-gradient(700px 420px at 85% -5%,rgba(255,61,189,.14),transparent 70%),
+ radial-gradient(640px 420px at 5% 20%,rgba(198,255,61,.08),transparent 70%),
+ linear-gradient(rgba(255,255,255,.025) 1px,transparent 1px) 0 0/44px 44px,
+ linear-gradient(90deg,rgba(255,255,255,.025) 1px,transparent 1px) 0 0/44px 44px}
+/* navegación */
+.nav{position:sticky;top:0;z-index:50;background:rgba(7,8,10,.72);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav-in{display:flex;align-items:center;justify-content:space-between;height:66px;gap:16px}
+.logo{font-family:var(--mono);font-weight:600;text-decoration:none;font-size:18px}
+.logo b{color:var(--lime)}
+.links{display:flex;gap:6px;align-items:center}
+.links a{text-decoration:none;color:var(--mut);font-size:15px;padding:8px 12px;border-radius:8px}
+.links a:hover{color:var(--ink);background:var(--card)}
+.links .cv{color:#000;background:var(--lime);font-weight:600}
+.links .cv:hover{background:#d8ff70;color:#000}
+.menu{display:none;background:none;border:1px solid var(--line);border-radius:10px;width:44px;height:44px;cursor:pointer}
+@media(max-width:760px){.menu{display:block}.links{position:absolute;top:66px;left:0;right:0;flex-direction:column;align-items:stretch;background:var(--bg2);border-bottom:1px solid var(--line);padding:10px;display:none}.links.open{display:flex}}
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:48px;align-items:center;padding:72px 0 60px}
+@media(max-width:940px){.hero{grid-template-columns:minmax(0,1fr);padding-top:44px}}
+.status{display:inline-flex;align-items:center;gap:10px;font:14px var(--mono);color:var(--lime);border:1px solid rgba(198,255,61,.35);border-radius:99px;padding:6px 14px;margin-bottom:22px}
+.status i{width:8px;height:8px;border-radius:50%;background:var(--lime);box-shadow:0 0 12px var(--lime);animation:blink 1.6s infinite}
+@keyframes blink{50%{opacity:.3}}
+h1{margin:0;font-size:clamp(40px,6.4vw,76px);line-height:1.02;letter-spacing:-2px;font-weight:800}
+h1 .grad{background:linear-gradient(90deg,var(--lime),var(--cyan) 45%,var(--pink));-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{font-size:19px;color:var(--mut);max-width:52ch;margin:22px 0 28px}
+.sub b{color:var(--ink);font-weight:600}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:50px;padding:0 22px;border-radius:12px;text-decoration:none;font-weight:600;border:1px solid var(--line);background:var(--card);transition:transform .15s,border-color .15s}
+.btn:hover{transform:translateY(-2px);border-color:var(--lime)}
+.btn.main{background:var(--lime);color:#000;border-color:var(--lime)}
+.who{display:flex;align-items:center;gap:14px;margin-top:34px}
+.who img{width:64px;height:64px;border-radius:50%;object-fit:cover;border:2px solid var(--lime);box-shadow:0 0 0 5px rgba(198,255,61,.12)}
+.who span{font-size:15px;color:var(--mut)}
+.who b{display:block;color:var(--ink)}
+/* terminal */
+.term{background:#0b0d11;border:1px solid var(--line);border-radius:16px;box-shadow:0 30px 80px rgba(0,0,0,.55),0 0 0 1px rgba(198,255,61,.05) inset;overflow:hidden}
+.term-bar{display:flex;align-items:center;gap:7px;height:38px;padding:0 14px;background:#151820;border-bottom:1px solid var(--line)}
+.term-bar i{width:11px;height:11px;border-radius:50%;display:block}
+.term-bar span{margin-left:10px;font:13px var(--mono);color:var(--mut)}
+.term-out{height:300px;overflow-y:auto;white-space:pre-wrap;padding:16px 18px 6px;font:14.5px/1.65 var(--mono);color:#cfd6e0}
+.term-out .c{color:var(--lime)}
+.term-out .k{color:var(--cyan)}
+.term-out .p{color:var(--pink)}
+.term-out .m{color:var(--mut)}
+.term-out a{color:var(--cyan)}
+.term-in{display:flex;align-items:center;gap:8px;padding:10px 18px 14px;font:14.5px var(--mono)}
+.term-in label{color:var(--lime);white-space:nowrap}
+.term-in input{flex:1;background:transparent;border:0;outline:0;color:var(--ink);font:14.5px var(--mono);min-height:30px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;padding:0 18px 16px}
+.chips button{font:12.5px var(--mono);color:var(--mut);background:#151820;border:1px solid var(--line);border-radius:8px;padding:6px 10px;cursor:pointer;min-height:34px}
+.chips button:hover{color:var(--lime);border-color:var(--lime)}
+/* secciones */
+section{padding:70px 0}
+.eyebrow{font:14px var(--mono);color:var(--lime);margin:0 0 10px}
+h2{margin:0;font-size:clamp(30px,4.2vw,46px);line-height:1.08;letter-spacing:-1px}
+.lead{color:var(--mut);max-width:62ch;margin:12px 0 0}
+/* proyectos */
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:28px 0 22px}
+.filters button{min-height:40px;padding:0 16px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--mut);cursor:pointer;font-size:14px;font-weight:600}
+.filters button.on{background:var(--ink);color:#000;border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+@media(max-width:820px){.grid{grid-template-columns:minmax(0,1fr)}}
+.proj{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;display:flex;flex-direction:column;transition:border-color .2s,transform .2s}
+.proj:hover{border-color:rgba(198,255,61,.5);transform:translateY(-3px)}
+.proj.feat{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr)}
+@media(max-width:820px){.proj.feat{grid-template-columns:minmax(0,1fr)}}
+.shot{position:relative;display:block;aspect-ratio:16/10;overflow:hidden;background:#000}
+.proj.feat .shot{aspect-ratio:auto;min-height:100%}
+.shot img{width:100%;height:100%;object-fit:cover;object-position:top;display:block;transition:transform .5s}
+.proj:hover .shot img{transform:scale(1.04)}
+.shot .live{position:absolute;right:12px;top:12px;font:12px var(--mono);background:rgba(0,0,0,.75);color:var(--lime);padding:4px 10px;border-radius:99px;border:1px solid rgba(198,255,61,.4)}
+.pbody{padding:22px 24px 24px;display:flex;flex-direction:column;gap:10px;flex:1}
+.num{font:13px var(--mono);color:var(--pink)}
+.pbody h3{margin:0;font-size:23px;line-height:1.2}
+.pbody p{margin:0;color:var(--mut);font-size:15.5px}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tags span{font:12px var(--mono);color:var(--cyan);background:rgba(61,245,255,.08);border:1px solid rgba(61,245,255,.2);border-radius:6px;padding:3px 8px}
+.pact{display:flex;gap:10px;flex-wrap:wrap;margin-top:auto;padding-top:8px}
+.pact a{font-size:14px;min-height:42px;padding:0 16px}
+/* sobre mí */
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px}
+@media(max-width:860px){.about{grid-template-columns:minmax(0,1fr)}}
+.about p{color:#c9ced8}
+.about strong{color:var(--lime);font-weight:600}
+.tl{list-style:none;margin:0;padding:0;border-left:1px solid var(--line)}
+.tl li{position:relative;padding:0 0 22px 24px}
+.tl li::before{content:"";position:absolute;left:-6px;top:7px;width:11px;height:11px;border-radius:50%;background:var(--bg);border:2px solid var(--lime)}
+.tl li:nth-child(even)::before{border-color:var(--pink)}
+.tl time{font:13px var(--mono);color:var(--mut)}
+.tl b{display:block;font-size:16px}
+.tl span{color:var(--mut);font-size:14.5px}
+/* stack */
+.stack{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:30px}
+@media(max-width:980px){.stack{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.stack{grid-template-columns:minmax(0,1fr)}}
+.sk{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px}
+.sk h3{margin:0 0 12px;font:600 14px var(--mono);color:var(--lime)}
+.sk:nth-child(2) h3{color:var(--cyan)}.sk:nth-child(3) h3{color:var(--pink)}.sk:nth-child(4) h3{color:#ffd23d}
+.sk ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+.sk li{font-size:14px;background:#191c23;border-radius:8px;padding:5px 10px}
+/* contacto */
+.contact{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:40px;align-items:start}
+@media(max-width:860px){.contact{grid-template-columns:minmax(0,1fr)}}
+.clinks{display:grid;gap:10px;margin-top:24px}
+.clinks a{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:16px 18px;border:1px solid var(--line);border-radius:14px;background:var(--card);text-decoration:none;transition:border-color .2s}
+.clinks a:hover{border-color:var(--lime)}
+.clinks span{color:var(--mut);font:13px var(--mono)}
+form{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:26px;display:grid;gap:14px}
+form label{display:grid;gap:6px;font-size:14px;font-weight:600}
+form input,form textarea,form select{background:#0b0d11;border:1px solid var(--line);border-radius:10px;padding:12px 14px;font-size:16px;color:var(--ink)}
+form textarea{min-height:130px;resize:vertical}
+form input:focus,form textarea:focus{border-color:var(--lime);outline:0}
+form button{min-height:52px;border:0;border-radius:12px;background:var(--lime);color:#000;font-weight:800;font-size:16px;cursor:pointer}
+form button:disabled{opacity:.6}
+.fmsg{font:14px var(--mono);min-height:1.2em;margin:0}
+form select{background:#0b0d11;border:1px solid var(--line);border-radius:10px;padding:12px 14px;font-size:16px;color:var(--ink)}
+form select:focus{border-color:var(--lime);outline:0}
+form .consent{display:flex;gap:10px;align-items:flex-start;font-weight:400;font-size:13.5px;color:var(--mut);line-height:1.5}
+form .consent input{width:20px;height:20px;flex:none;margin-top:1px;accent-color:var(--lime)}
+form .consent a{color:var(--lime)}
+.privacy{border:1px solid var(--line);border-radius:12px;padding:0 14px;font-size:13px;color:var(--mut);line-height:1.55}
+.privacy summary{cursor:pointer;padding:12px 0;font-weight:600;color:var(--ink)}
+.privacy dl{margin:0 0 12px;display:grid;grid-template-columns:auto 1fr;gap:6px 12px}
+.privacy dt{font-weight:600;color:var(--ink)}.privacy dd{margin:0}
+@media(max-width:560px){.privacy dl{grid-template-columns:1fr}.privacy dd{margin-bottom:6px}}
+footer{border-top:1px solid var(--line);padding:26px 0 40px;color:var(--mut);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s,transform .6s}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}.reveal{opacity:1;transform:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<nav class="nav" aria-label="Principal">
+  <div class="wrap nav-in">
+    <a class="logo" href="#inicio">leidy<b>.</b>troconis<b>_</b></a>
+    <button class="menu" id="menu" aria-label="Abrir menú" aria-expanded="false">☰</button>
+    <div class="links" id="links">
+      <a href="#proyectos">Proyectos</a><a href="#sobre-mi">Sobre mí</a><a href="#stack">Stack</a><a href="#contacto">Contacto</a>
+      <a class="cv" href="#contacto" data-cv>Solicitar CV</a>
+    </div>
+  </div>
+</nav>
+
+<header class="wrap hero" id="inicio">
+  <div>
+    <div class="status"><i></i>Disponible · remoto o Tenerife</div>
+    <h1>Creo webs que <span class="grad">trabajan por ti</span> con IA.</h1>
+    <p class="sub">Soy <b>Leidy Troconis</b>, desarrolladora <b>front-end</b> especializada en <b>automatización con IA</b>. Construyo interfaces con React, JavaScript y WordPress, y uso Claude Code para convertir procesos lentos en herramientas que funcionan.</p>
+    <div class="ctas">
+      <a class="btn main" href="#proyectos">Ver proyectos ↓</a>
+      <a class="btn" href="https://www.linkedin.com/in/leidytroconis" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn" href="https://github.com/Leidymt2024" target="_blank" rel="noopener">GitHub</a>
+    </div>
+    <div class="who"><img src="foto.jpg" alt="Foto de Leidy Troconis" width="64" height="64"><span><b>+10 años en gestión</b>ahora construyendo con código e IA</span></div>
+  </div>
+
+  <div class="term" role="region" aria-label="Terminal interactiva">
+    <div class="term-bar"><i style="background:#ff5f57"></i><i style="background:#febc2e"></i><i style="background:#28c840"></i><span>leidy@portfolio: ~</span></div>
+    <div class="term-out" id="out" aria-live="polite"></div>
+    <form class="term-in" id="tform" style="background:none;border:0;padding:10px 18px 14px;display:flex;border-radius:0">
+      <label for="cmd">~ $</label><input id="cmd" autocomplete="off" spellcheck="false" placeholder="escribe help o pulsa un comando">
+    </form>
+    <div class="chips" id="chips"></div>
+  </div>
+</header>
+
+<section id="proyectos">
+  <div class="wrap">
+    <p class="eyebrow">// 01 · proyectos</p>
+    <h2>Herramientas reales, publicadas y probadas</h2>
+    <p class="lead">Cada proyecto resuelve un problema concreto de empresas o entidades. Todos tienen demo en vivo y código abierto en GitHub.</p>
+    <div class="filters" id="filters" role="tablist" aria-label="Filtrar proyectos"></div>
+    <div class="grid" id="grid"></div>
+  </div>
+</section>
+
+<section id="sobre-mi">
+  <div class="wrap about">
+    <div class="reveal">
+      <p class="eyebrow">// 02 · sobre mí</p>
+      <h2>Del despacho al código</h2>
+      <p class="lead" style="margin-bottom:18px">Un perfil poco habitual: entiendo el negocio porque he trabajado dentro de él.</p>
+      <p>Durante <strong>diez años</strong> coordiné la administración y los recursos humanos en el Instituto Venezolano de los Seguros Sociales. Ahí aprendí lo que cuesta un proceso mal diseñado y lo que vale un dato bien puesto.</p>
+      <p>En Tenerife me formé como <strong>desarrolladora front-end</strong> y me especialicé en <strong>transformación digital</strong> e <strong>igualdad</strong>. Hoy uso la IA como herramienta de trabajo diaria: le encargo tareas reales, reviso lo que genera y lo dejo funcionando.</p>
+      <p>Busco un equipo donde unir las dos cosas: <strong>tecnología útil</strong> y <strong>comprensión del negocio</strong>.</p>
+    </div>
+    <ol class="tl reveal">
+      <li><time>sep–nov 2026</time><b>Gestión y apoyo a la transformación digital (355 h)</b><span>Eurocampus · diagnósticos de madurez digital</span></li>
+      <li><time>mar–nov 2026</time><b>Programa Diginnova · Universidad de La Laguna</b><span>Prácticas en mentorDay: migración de 3.278 cuestionarios a Zoho Forms y automatización de informes con IA</span></li>
+      <li><time>feb–jul 2026</time><b>Certificado de Promoción de la Igualdad</b><span>Eurocampus · prácticas en la Asociación ACTÚA</span></li>
+      <li><time>2025–2026</time><b>Nóminas y gestión laboral</b><span>Audiolis · Sistema RED, Contrat@, A3innuva</span></li>
+      <li><time>2024–2025</time><b>Bootcamp de desarrollo front-end</b><span>Code Space Academy · React, JavaScript, Git</span></li>
+      <li><time>2008–2018</time><b>Coordinadora de Administración y RR. HH.</b><span>Instituto Venezolano de los Seguros Sociales</span></li>
+    </ol>
+  </div>
+</section>
+
+<section id="stack">
+  <div class="wrap">
+    <p class="eyebrow">// 03 · stack</p>
+    <h2>Con qué trabajo</h2>
+    <div class="stack reveal">
+      <div class="sk"><h3>front-end</h3><ul><li>React</li><li>JavaScript ES6+</li><li>HTML5</li><li>CSS3</li><li>Tailwind CSS</li><li>Sass</li><li>Vite</li><li>React Router</li><li>Accesibilidad</li></ul></div>
+      <div class="sk"><h3>ia y automatización</h3><ul><li>Claude Code</li><li>ChatGPT</li><li>Prompt engineering</li><li>Node.js (scripts)</li><li>APIs REST</li><li>Zoho Forms</li></ul></div>
+      <div class="sk"><h3>web y diseño</h3><ul><li>WordPress</li><li>Elementor</li><li>Figma</li><li>Git y GitHub</li><li>GitHub Pages</li><li>Responsive</li></ul></div>
+      <div class="sk"><h3>gestión</h3><ul><li>Transformación digital</li><li>Administración y RR. HH.</li><li>Nóminas · Sistema RED</li><li>Igualdad</li><li>Excel</li><li>Microsoft 365</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section id="contacto">
+  <div class="wrap contact">
+    <div class="reveal">
+      <p class="eyebrow">// 04 · contacto</p>
+      <h2>¿Hablamos?</h2>
+      <p class="lead">Busco puestos de front-end, automatización con IA o transformación digital. Prefiero remoto; presencial en Tenerife. ¿Quieres mi CV? Pídemelo por el formulario y te lo envío.</p>
+      <div class="clinks">
+        <a href="https://www.linkedin.com/in/leidytroconis" target="_blank" rel="noopener">linkedin.com/in/leidytroconis <span>linkedin</span></a>
+        <a href="https://github.com/Leidymt2024" target="_blank" rel="noopener">github.com/Leidymt2024 <span>github</span></a>
+      </div>
+    </div>
+    <form id="cform" class="reveal" novalidate>
+      <label>Nombre<input name="nombre" required autocomplete="name"></label>
+      <label>Correo electrónico<input name="email" type="email" required autocomplete="email"></label>
+      <label>Empresa (opcional)<input name="empresa" autocomplete="organization"></label>
+      <label>¿Sobre qué quieres hablar?<select name="motivo" required><option value="">Elige una opción</option><option>Oferta de empleo</option><option>Solicitud de CV</option><option>Proyecto o colaboración</option><option>Otro</option></select></label>
+      <label>Mensaje<textarea name="mensaje" required placeholder="Cuéntame el puesto, el proyecto o lo que necesitas."></textarea></label>
+      <details class="privacy" id="privacidad"><summary>Información sobre protección de datos</summary><dl>
+        <dt>Responsable</dt><dd>Leidy Troconis.</dd>
+        <dt>Finalidad</dt><dd>Responder a tu mensaje y, si lo pides, enviarte mi CV o información sobre el puesto o proyecto que me propones. No uso tus datos para nada más ni te enviaré publicidad.</dd>
+        <dt>Legitimación</dt><dd>Tu consentimiento, que das al marcar la casilla.</dd>
+        <dt>Destinatarios</dt><dd>No cedo tus datos a nadie. El formulario se envía a mi correo a través de FormSubmit, un servicio externo que solo transmite el mensaje.</dd>
+        <dt>Conservación</dt><dd>El tiempo necesario para atender tu solicitud y, como máximo, 12 meses. Después los borro.</dd>
+        <dt>Derechos</dt><dd>Puedes pedir acceso, rectificación o borrado de tus datos escribiéndome por este mismo formulario (motivo «Otro»). También puedes reclamar ante la Agencia Española de Protección de Datos (aepd.es).</dd>
+      </dl></details>
+      <label class="consent"><input type="checkbox" name="acepto" required><span>He leído la <a href="#privacidad" id="verpriv">información sobre protección de datos</a> y acepto que Leidy Troconis use mis datos solo para responder a mi mensaje.</span></label>
+      <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+      <button type="submit">Enviar mensaje</button>
+      <p class="fmsg" id="fmsg" role="status"></p>
+    </form>
+  </div>
+</section>
+
+<footer><div class="wrap"><span>© 2026 Leidy Troconis · Hecho a mano con HTML, CSS, JavaScript y Claude Code</span><a href="#inicio">Volver arriba ↑</a></div></footer>
+
+<script>
+{
+const PROJ=[
+ {id:"verificador-lanzamientos",img:"verificador",t:"Verificador de lanzamientos",d:"Panel que revisa enlaces, fechas y UTMs de un lanzamiento con directo, genera el calendario de emails y WhatsApp y mide el embudo. Incluye un script en Node.js para comprobar enlaces desde la terminal.",tags:["Claude Code","JavaScript","Node.js","Automatización"],cat:["ia"],feat:true},
+ {id:"ecommerce-react",img:"tienda",t:"Sabor Canario · tienda en React",d:"Tienda online con fotos de producto, catálogo desde JSON, filtros, buscador, carrito persistente y compra simulada con validación en tiempo real.",tags:["React","React Router","Vite","Context + useReducer"],cat:["react"]},
+ {id:"diagnostico-digital",img:"diagnostico",t:"Diagnóstico digital para pymes",d:"24 preguntas en 6 áreas que dan la madurez digital de una empresa, un gráfico de radar y las 3 prioridades de acción.",tags:["JavaScript","SVG","Transformación digital"],cat:["social"]},
+ {id:"revisor-lenguaje-inclusivo",img:"revisor",t:"Revisor de lenguaje inclusivo",d:"Detecta masculinos genéricos en textos en español y propone alternativas que se aplican con un clic.",tags:["Claude Code","JavaScript","Regex Unicode"],cat:["ia","social"]}
+];
+const FIL=[["todos","Todos"],["ia","IA y automatización"],["react","React"],["social","Herramientas para empresas"]];
+const U="https://leidymt2024.github.io/",G="https://github.com/Leidymt2024/";
+const $=id=>document.getElementById(id);
+let cur="todos";
+function grid(){
+  $('filters').innerHTML=FIL.map(([k,l])=>`<button role="tab" aria-selected="${k===cur}" class="${k===cur?'on':''}" data-f="${k}">${l}</button>`).join('');
+  const list=PROJ.filter(p=>cur==="todos"||p.cat.includes(cur));
+  $('grid').innerHTML=list.map((p,i)=>`<article class="proj${p.feat&&cur==="todos"?' feat':''}">
+    <a class="shot" href="${U+p.id}/" target="_blank" rel="noopener" aria-label="Abrir demo de ${p.t}"><img src="${p.img||p.id}.jpg" alt="Captura de ${p.t}" loading="lazy"><span class="live">● demo en vivo</span></a>
+    <div class="pbody"><span class="num">0${PROJ.indexOf(p)+1}</span><h3>${p.t}</h3><p>${p.d}</p>
+    <div class="tags">${p.tags.map(t=>`<span>${t}</span>`).join('')}</div>
+    <div class="pact"><a class="btn main" href="${U+p.id}/" target="_blank" rel="noopener">Ver demo ↗</a><a class="btn" href="${G+p.id}" target="_blank" rel="noopener">Código</a></div></div></article>`).join('');
+}
+$('filters').addEventListener('click',e=>{const b=e.target.closest('[data-f]');if(b){cur=b.dataset.f;grid()}});
+grid();
+
+/* terminal interactiva */
+const out=$('out'),cmd=$('cmd');
+const CMDS={
+ help:()=>`<span class="m">Comandos disponibles:</span>\n<span class="k">sobre-mi</span>   quién soy\n<span class="k">proyectos</span>  lo que he construido\n<span class="k">stack</span>      tecnologías\n<span class="k">ia</span>         cómo trabajo con IA\n<span class="k">contacto</span>   cómo encontrarme\n<span class="k">cv</span>         solicitar mi CV\n<span class="k">clear</span>      limpiar`,
+ "sobre-mi":()=>`Desarrolladora <span class="c">front-end</span> + <span class="p">automatización con IA</span>.\n10 años en administración y RR. HH. antes del código.\nTenerife 🌋 · remoto`,
+ proyectos:()=>PROJ.map((p,i)=>`<span class="c">0${i+1}</span> <a href="${U+p.id}/" target="_blank" rel="noopener">${p.t}</a>`).join('\n'),
+ stack:()=>`<span class="k">front</span>   React · JavaScript · HTML · CSS · Tailwind · Vite\n<span class="k">ia</span>      Claude Code · ChatGPT · Node.js · APIs REST\n<span class="k">web</span>     WordPress · Elementor · Figma · Git`,
+ ia:()=>`1. Defino el problema y el resultado esperado\n2. Encargo el trabajo a <span class="c">Claude Code</span>\n3. Reviso el código y lo pruebo con casos reales\n4. Publico y documento\n<span class="m">La IA acelera; el criterio lo pongo yo.</span>`,
+ contacto:()=>`Escríbeme desde el <a href="#contacto">formulario de contacto</a>\n<a href="https://www.linkedin.com/in/leidytroconis" target="_blank" rel="noopener">linkedin.com/in/leidytroconis</a>`,
+ cv:()=>{setTimeout(pedirCV,400);return 'Mi CV se envía bajo solicitud. Te llevo al formulario… <span class="c">✓</span>'},
+ sudo:()=>`<span class="p">Permiso denegado.</span> Pero puedes contratarme 😉`
+};
+const print=(html)=>{out.insertAdjacentHTML('beforeend',html+'\n');out.scrollTop=out.scrollHeight};
+function run(c){
+  c=c.trim().toLowerCase().replace(/^\$\s*/,'');if(!c)return;
+  print(`<span class="c">~ $</span> ${c.replace(/[&<>]/g,'')}`);
+  if(c==="clear"){out.innerHTML='';return}
+  const f=CMDS[c]||CMDS[c.replace(' ','-')];
+  print(f?f():`<span class="p">comando no encontrado:</span> ${c.replace(/[&<>]/g,'')} · prueba <span class="k">help</span>`);
+}
+$('chips').innerHTML=['help','sobre-mi','proyectos','stack','ia','contacto'].map(c=>`<button type="button" data-c="${c}">${c}</button>`).join('');
+$('chips').addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(b)run(b.dataset.c)});
+$('tform').addEventListener('submit',e=>{e.preventDefault();run(cmd.value);cmd.value=''});
+const intro=['Hola 👋 soy Leidy.','Escribe <span class="k">help</span> o pulsa un comando de abajo.'];
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(reduce){intro.forEach(print)}else{let i=0;const t=()=>{if(i<intro.length){print(intro[i++]);setTimeout(t,650)}};setTimeout(t,400)}
+
+/* menú móvil */
+$('menu').onclick=()=>{const o=$('links').classList.toggle('open');$('menu').setAttribute('aria-expanded',o)};
+$('links').addEventListener('click',e=>{if(e.target.tagName==='A')$('links').classList.remove('open')});
+
+/* aparición al hacer scroll */
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+/* solicitud de CV: el CV no está publicado; se pide por el formulario */
+$('verpriv').addEventListener('click',e=>{e.preventDefault();$('privacidad').open=true;$('privacidad').scrollIntoView({behavior:'smooth',block:'center'})});
+function pedirCV(){const f=$('cform');f.motivo.value='Solicitud de CV';if(!f.mensaje.value.trim())f.mensaje.value='Hola, Leidy. Me gustaría recibir tu CV.';$('contacto').scrollIntoView({behavior:'smooth'});setTimeout(()=>f.nombre.focus({preventScroll:true}),600)}
+document.querySelectorAll('[data-cv]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();pedirCV()}));
+
+/* formulario de contacto (FormSubmit: llega al correo sin servidor propio) */
+$('cform').addEventListener('submit',async e=>{
+  e.preventDefault();const f=e.target,m=$('fmsg');
+  const d=Object.fromEntries(new FormData(f));const esCV=d.motivo==='Solicitud de CV';
+  if(!d.nombre.trim()||!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(d.email)||!d.motivo||d.mensaje.trim().length<10){m.style.color='var(--pink)';m.textContent='Completa nombre, un correo válido, el motivo y un mensaje de al menos 10 caracteres.';return}
+  if(!f.acepto.checked){m.style.color='var(--pink)';m.textContent='Para enviar, marca la casilla de protección de datos.';return}
+  delete d.acepto;d.consentimiento='Sí, aceptó la información de protección de datos';
+  const btn=f.querySelector('button');btn.disabled=true;m.style.color='var(--mut)';m.textContent='Enviando…';
+  try{
+    const r=await fetch('https://formsubmit.co/ajax/f87515fd415059e1ca49767626cfef17',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({...d,_subject:d.motivo+' · desde tu portfolio',_template:'table'})});
+    if(!r.ok)throw 0;
+    m.style.color='var(--lime)';m.textContent=esCV?'¡Solicitud enviada! Te enviaré mi CV por correo.':'¡Mensaje enviado! Te responderé pronto.';f.reset();
+  }catch(err){m.style.color='var(--pink)';m.innerHTML='No se pudo enviar. Inténtalo de nuevo o escríbeme por <a href="https://www.linkedin.com/in/leidytroconis" target="_blank" rel="noopener">LinkedIn</a>.'}
+  btn.disabled=false;
+});
+}
+</script>
+</body>
+</html>
