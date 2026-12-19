@@ -8,6 +8,7 @@
 <meta property="og:title" content="Leidy Troconis · Front-End + IA">
 <meta property="og:description" content="Webs y herramientas que automatizan el trabajo con IA. Proyectos, stack y contacto.">
 <meta property="og:image" content="foto.jpg">
+<link rel="icon" href="logo-lt.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
@@ -30,13 +31,13 @@ body::before{content:"";position:fixed;inset:0;z-index:-1;background:
 /* navegación */
 .nav{position:sticky;top:0;z-index:50;background:rgba(7,8,10,.72);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
 .nav-in{display:flex;align-items:center;justify-content:space-between;height:66px;gap:16px}
-.logo{font-family:var(--mono);font-weight:600;text-decoration:none;font-size:18px}
+.logo{font-family:var(--mono);font-weight:600;text-decoration:none;font-size:18px;display:inline-flex;align-items:center;gap:10px}.logo img{width:40px;height:40px;transition:transform .25s,filter .25s}.logo:hover img{transform:rotate(-8deg) scale(1.08);filter:drop-shadow(0 0 8px rgba(199,125,255,.7))}
 .logo b{color:var(--lime)}
 .links{display:flex;gap:6px;align-items:center}
 .links a{text-decoration:none;color:var(--mut);font-size:15px;padding:8px 12px;border-radius:8px}
 .links a:hover{color:var(--ink);background:var(--card)}
 .links .cv{color:#000;background:var(--lime);font-weight:600}
-.links .cv:hover{background:#d8ff70;color:#000}
+.links .cv{transition:background .2s,box-shadow .2s}.links .cv:hover{background:#e0aaff;color:#000;box-shadow:0 0 18px rgba(199,125,255,.55)}
 .menu{display:none;background:none;border:1px solid var(--line);border-radius:10px;width:44px;height:44px;cursor:pointer}
 @media(max-width:760px){.menu{display:block}.links{position:absolute;top:66px;left:0;right:0;flex-direction:column;align-items:stretch;background:var(--bg2);border-bottom:1px solid var(--line);padding:10px;display:none}.links.open{display:flex}}
 /* hero */
@@ -182,7 +183,7 @@ footer .flinks a:hover{color:var(--lime)}
 <body>
 <nav class="nav" aria-label="Principal">
   <div class="wrap nav-in">
-    <a class="logo" href="#inicio">leidy<b>.</b>troconis<b>_</b></a>
+    <a class="logo" href="#inicio"><img src="logo-lt.png" alt="" width="40" height="40"><span>leidy<b>.</b>troconis<b>_</b></span></a>
     <button class="menu" id="menu" aria-label="Abrir menú" aria-expanded="false">☰</button>
     <div class="links" id="links">
       <a href="#proyectos">Proyectos</a><a href="#sobre-mi">Sobre mí</a><a href="#stack">Stack</a><a href="#contacto">Contacto</a>
