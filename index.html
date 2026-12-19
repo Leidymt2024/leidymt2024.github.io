@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Leidy Troconis · Desarrolladora Front-End y Automatización con IA</title>
-<meta name="description" content="Portfolio de Leidy Troconis: desarrolladora front-end (React, JavaScript, WordPress) especializada en automatización con IA y Claude Code. Tenerife · Remoto.">
+<meta name="description" content="Portfolio de Leidy Troconis: desarrolladora front-end (React, JavaScript, WordPress) especializada en automatización con IA. Tenerife · Remoto.">
 <meta property="og:title" content="Leidy Troconis · Front-End + IA">
 <meta property="og:description" content="Webs y herramientas que automatizan el trabajo con IA. Proyectos, stack y contacto.">
 <meta property="og:image" content="foto.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#07080a;--bg2:#0e1014;--card:#121419;--line:#23262e;--ink:#f3f5f7;--mut:#9aa1ad;--lime:#c6ff3d;--pink:#ff3dbd;--cyan:#3df5ff;--mono:'JetBrains Mono','DejaVu Sans Mono',monospace}
+:root{--bg:#07080a;--bg2:#0e1014;--card:#121419;--line:#23262e;--ink:#f3f5f7;--mut:#9aa1ad;--lime:#c77dff;--pink:#ff6bd6;--cyan:#e0aaff;--mono:'JetBrains Mono','DejaVu Sans Mono',monospace}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:80px}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Sora,'Segoe UI',system-ui,sans-serif;overflow-x:clip}
@@ -24,7 +24,7 @@ button,input,textarea{font:inherit;color:inherit}
 /* fondo: rejilla y halos */
 body::before{content:"";position:fixed;inset:0;z-index:-1;background:
  radial-gradient(700px 420px at 85% -5%,rgba(255,61,189,.14),transparent 70%),
- radial-gradient(640px 420px at 5% 20%,rgba(198,255,61,.08),transparent 70%),
+ radial-gradient(640px 420px at 5% 20%,rgba(199,125,255,.08),transparent 70%),
  linear-gradient(rgba(255,255,255,.025) 1px,transparent 1px) 0 0/44px 44px,
  linear-gradient(90deg,rgba(255,255,255,.025) 1px,transparent 1px) 0 0/44px 44px}
 /* navegación */
@@ -42,11 +42,11 @@ body::before{content:"";position:fixed;inset:0;z-index:-1;background:
 /* hero */
 .hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:48px;align-items:center;padding:72px 0 60px}
 @media(max-width:940px){.hero{grid-template-columns:minmax(0,1fr);padding-top:44px}}
-.status{display:inline-flex;align-items:center;gap:10px;font:14px var(--mono);color:var(--lime);border:1px solid rgba(198,255,61,.35);border-radius:99px;padding:6px 14px;margin-bottom:22px}
+.status{display:inline-flex;align-items:center;gap:10px;font:14px var(--mono);color:var(--lime);border:1px solid rgba(199,125,255,.35);border-radius:99px;padding:6px 14px;margin-bottom:22px}
 .status i{width:8px;height:8px;border-radius:50%;background:var(--lime);box-shadow:0 0 12px var(--lime);animation:blink 1.6s infinite}
 @keyframes blink{50%{opacity:.3}}
 h1{margin:0;font-size:clamp(40px,6.4vw,76px);line-height:1.02;letter-spacing:-2px;font-weight:800}
-h1 .grad{background:linear-gradient(90deg,var(--lime),var(--cyan) 45%,var(--pink));-webkit-background-clip:text;background-clip:text;color:transparent}
+h1 .grad{background:linear-gradient(90deg,#7dd3fc,#c77dff 50%,#ff6bd6);-webkit-background-clip:text;background-clip:text;color:transparent}
 .sub{font-size:19px;color:var(--mut);max-width:52ch;margin:22px 0 28px}
 .sub b{color:var(--ink);font-weight:600}
 .ctas{display:flex;flex-wrap:wrap;gap:12px}
@@ -54,11 +54,11 @@ h1 .grad{background:linear-gradient(90deg,var(--lime),var(--cyan) 45%,var(--pink
 .btn:hover{transform:translateY(-2px);border-color:var(--lime)}
 .btn.main{background:var(--lime);color:#000;border-color:var(--lime)}
 .who{display:flex;align-items:center;gap:14px;margin-top:34px}
-.who img{width:64px;height:64px;border-radius:50%;object-fit:cover;border:2px solid var(--lime);box-shadow:0 0 0 5px rgba(198,255,61,.12)}
+.who img{width:64px;height:64px;border-radius:50%;object-fit:cover;border:2px solid var(--lime);box-shadow:0 0 0 5px rgba(199,125,255,.12);transition:border-color .25s,box-shadow .25s,transform .25s}.who img:hover{border-color:#e0aaff;box-shadow:0 0 0 6px rgba(224,170,255,.28),0 0 26px rgba(199,125,255,.75);transform:scale(1.06)}
 .who span{font-size:15px;color:var(--mut)}
 .who b{display:block;color:var(--ink)}
 /* terminal */
-.term{background:#0b0d11;border:1px solid var(--line);border-radius:16px;box-shadow:0 30px 80px rgba(0,0,0,.55),0 0 0 1px rgba(198,255,61,.05) inset;overflow:hidden}
+.term{background:#0b0d11;border:1px solid var(--line);border-radius:16px;box-shadow:0 30px 80px rgba(0,0,0,.55),0 0 0 1px rgba(199,125,255,.05) inset;overflow:hidden}
 .term-bar{display:flex;align-items:center;gap:7px;height:38px;padding:0 14px;background:#151820;border-bottom:1px solid var(--line)}
 .term-bar i{width:11px;height:11px;border-radius:50%;display:block}
 .term-bar span{margin-left:10px;font:13px var(--mono);color:var(--mut)}
@@ -86,20 +86,20 @@ h2{margin:0;font-size:clamp(30px,4.2vw,46px);line-height:1.08;letter-spacing:-1p
 .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
 @media(max-width:820px){.grid{grid-template-columns:minmax(0,1fr)}}
 .proj{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;display:flex;flex-direction:column;transition:border-color .2s,transform .2s}
-.proj:hover{border-color:rgba(198,255,61,.5);transform:translateY(-3px)}
+.proj{transition:border-color .25s,transform .25s,box-shadow .25s}.proj:hover{border-color:rgba(199,125,255,.7);transform:translateY(-8px);box-shadow:0 18px 40px rgba(0,0,0,.45),0 0 28px rgba(199,125,255,.25)}
 .proj.feat{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr)}
 @media(max-width:820px){.proj.feat{grid-template-columns:minmax(0,1fr)}}
 .shot{position:relative;display:block;aspect-ratio:16/10;overflow:hidden;background:#000}
 .proj.feat .shot{aspect-ratio:auto;min-height:100%}
 .shot img{width:100%;height:100%;object-fit:cover;object-position:top;display:block;transition:transform .5s}
 .proj:hover .shot img{transform:scale(1.04)}
-.shot .live{position:absolute;right:12px;top:12px;font:12px var(--mono);background:rgba(0,0,0,.75);color:var(--lime);padding:4px 10px;border-radius:99px;border:1px solid rgba(198,255,61,.4)}
+.shot .live{position:absolute;right:12px;top:12px;font:12px var(--mono);background:rgba(0,0,0,.75);color:var(--lime);padding:4px 10px;border-radius:99px;border:1px solid rgba(199,125,255,.4)}
 .pbody{padding:22px 24px 24px;display:flex;flex-direction:column;gap:10px;flex:1}
 .num{font:13px var(--mono);color:var(--pink)}
 .pbody h3{margin:0;font-size:23px;line-height:1.2}
 .pbody p{margin:0;color:var(--mut);font-size:15.5px}
 .tags{display:flex;flex-wrap:wrap;gap:6px}
-.tags span{font:12px var(--mono);color:var(--cyan);background:rgba(61,245,255,.08);border:1px solid rgba(61,245,255,.2);border-radius:6px;padding:3px 8px}
+.tags span{font:12px var(--mono);color:var(--cyan);background:rgba(224,170,255,.08);border:1px solid rgba(224,170,255,.2);border-radius:6px;padding:3px 8px}
 .pact{display:flex;gap:10px;flex-wrap:wrap;margin-top:auto;padding-top:8px}
 .pact a{font-size:14px;min-height:42px;padding:0 16px}
 /* sobre mí */
@@ -128,7 +128,7 @@ h2{margin:0;font-size:clamp(30px,4.2vw,46px);line-height:1.08;letter-spacing:-1p
 @media(max-width:860px){.contact{grid-template-columns:minmax(0,1fr)}}
 .clinks{display:grid;gap:10px;margin-top:24px}
 .clinks a{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:16px 18px;border:1px solid var(--line);border-radius:14px;background:var(--card);text-decoration:none;transition:border-color .2s}
-.clinks a:hover{border-color:var(--lime)}
+.clinks a{transition:border-color .2s,transform .2s}.clinks a:hover{border-color:var(--lime);transform:translateX(6px)}
 .clinks span{color:var(--mut);font:13px var(--mono)}
 form{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:26px;display:grid;gap:14px}
 form label{display:grid;gap:6px;font-size:14px;font-weight:600}
@@ -153,6 +153,20 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
 .reveal{opacity:0;transform:translateY(18px);transition:opacity .6s,transform .6s}
 .reveal.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}.reveal{opacity:1;transform:none}html{scroll-behavior:auto}}
+
+.ctas{align-items:center}
+.soc{display:inline-flex;gap:18px;align-items:center;margin-left:8px}
+.soc a{color:var(--lime);display:inline-flex;transition:transform .15s,filter .15s}
+.soc a:hover{transform:translateY(-4px) scale(1.15);color:#e0aaff;filter:drop-shadow(0 0 10px rgba(199,125,255,.8))}
+.soc svg{width:30px;height:30px;fill:currentColor}
+.clinks a .ci{display:inline-flex;align-items:center;gap:12px}
+.clinks a .ci svg{width:22px;height:22px;fill:var(--lime);color:var(--lime)}
+footer{border-top:1px solid var(--line);padding:34px 0 40px;color:var(--mut);font-size:14px}
+footer .wrap{display:flex;flex-direction:column;align-items:center;gap:16px;text-align:center}
+footer .soc{margin:0}
+footer .flinks{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 28px}
+footer .flinks a{color:var(--ink);text-decoration:none;font-size:15px}
+footer .flinks a:hover{color:var(--lime)}
 </style>
 </head>
 <body>
@@ -171,11 +185,10 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
   <div>
     <div class="status"><i></i>Disponible · remoto o Tenerife</div>
     <h1>Creo webs que <span class="grad">trabajan por ti</span> con IA.</h1>
-    <p class="sub">Soy <b>Leidy Troconis</b>, desarrolladora <b>front-end</b> especializada en <b>automatización con IA</b>. Construyo interfaces con React, JavaScript y WordPress, y uso Claude Code para convertir procesos lentos en herramientas que funcionan.</p>
+    <p class="sub">Soy <b>Leidy Troconis</b>, desarrolladora <b>front-end</b> especializada en <b>automatización con IA</b>. Construyo interfaces con React, JavaScript y WordPress, y uso inteligencia artificial para convertir procesos lentos en herramientas que funcionan.</p>
     <div class="ctas">
       <a class="btn main" href="#proyectos">Ver proyectos ↓</a>
-      <a class="btn" href="https://www.linkedin.com/in/leidytroconis" target="_blank" rel="noopener">LinkedIn</a>
-      <a class="btn" href="https://github.com/Leidymt2024" target="_blank" rel="noopener">GitHub</a>
+      <div class="soc "><a href="https://www.linkedin.com/in/leidytroconis" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a><a href="https://github.com/Leidymt2024" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a><a href="https://leidytroconis.wordpress.com" target="_blank" rel="noopener" aria-label="Mi web en WordPress" title="Mi web en WordPress"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10.6" fill="none" stroke="currentColor" stroke-width="1.8"/><text x="12" y="16.6" text-anchor="middle" font-family="Georgia,DejaVu Serif,serif" font-weight="700" font-size="13" fill="currentColor">W</text></svg></a></div>
     </div>
     <div class="who"><img src="foto.jpg" alt="Foto de Leidy Troconis" width="64" height="64"><span><b>+10 años en gestión</b>ahora construyendo con código e IA</span></div>
   </div>
@@ -241,8 +254,9 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
       <h2>¿Hablamos?</h2>
       <p class="lead">Busco puestos de front-end, automatización con IA o transformación digital. Prefiero remoto; presencial en Tenerife. ¿Quieres mi CV? Pídemelo por el formulario y te lo envío.</p>
       <div class="clinks">
-        <a href="https://www.linkedin.com/in/leidytroconis" target="_blank" rel="noopener">linkedin.com/in/leidytroconis <span>linkedin</span></a>
-        <a href="https://github.com/Leidymt2024" target="_blank" rel="noopener">github.com/Leidymt2024 <span>github</span></a>
+        <a href="https://www.linkedin.com/in/leidytroconis" target="_blank" rel="noopener"><span class="ci"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>linkedin.com/in/leidytroconis</span> <span>linkedin</span></a>
+        <a href="https://github.com/Leidymt2024" target="_blank" rel="noopener"><span class="ci"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>github.com/Leidymt2024</span> <span>github</span></a>
+        <a href="https://leidytroconis.wordpress.com" target="_blank" rel="noopener"><span class="ci"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10.6" fill="none" stroke="currentColor" stroke-width="1.8"/><text x="12" y="16.6" text-anchor="middle" font-family="Georgia,DejaVu Serif,serif" font-weight="700" font-size="13" fill="currentColor">W</text></svg>leidytroconis.wordpress.com</span> <span>web</span></a>
       </div>
     </div>
     <form id="cform" class="reveal" novalidate>
@@ -267,15 +281,15 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
   </div>
 </section>
 
-<footer><div class="wrap"><span>© 2026 Leidy Troconis · Hecho a mano con HTML, CSS, JavaScript y Claude Code</span><a href="#inicio">Volver arriba ↑</a></div></footer>
+<footer><div class="wrap"><div class="soc "><a href="https://www.linkedin.com/in/leidytroconis" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a><a href="https://github.com/Leidymt2024" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a><a href="https://leidytroconis.wordpress.com" target="_blank" rel="noopener" aria-label="Mi web en WordPress" title="Mi web en WordPress"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10.6" fill="none" stroke="currentColor" stroke-width="1.8"/><text x="12" y="16.6" text-anchor="middle" font-family="Georgia,DejaVu Serif,serif" font-weight="700" font-size="13" fill="currentColor">W</text></svg></a></div><nav class="flinks" aria-label="Enlaces legales"><a href="aviso-legal.html">Aviso legal</a><a href="privacidad.html">Política de privacidad</a><a href="#contacto">Contacto</a><a href="#inicio">Volver arriba ↑</a></nav><span>© 2026 Leidy Troconis · Diseñado y desarrollado con HTML, CSS y JavaScript</span></div></footer>
 
 <script>
 {
 const PROJ=[
- {id:"verificador-lanzamientos",img:"verificador",t:"Verificador de lanzamientos",d:"Panel que revisa enlaces, fechas y UTMs de un lanzamiento con directo, genera el calendario de emails y WhatsApp y mide el embudo. Incluye un script en Node.js para comprobar enlaces desde la terminal.",tags:["Claude Code","JavaScript","Node.js","Automatización"],cat:["ia"],feat:true},
- {id:"ecommerce-react",img:"tienda",t:"Sabor Canario · tienda en React",d:"Tienda online con fotos de producto, catálogo desde JSON, filtros, buscador, carrito persistente y compra simulada con validación en tiempo real.",tags:["React","React Router","Vite","Context + useReducer"],cat:["react"]},
+ {id:"ecommerce-react",img:"tienda",t:"Sabor Canario · tienda en React",d:"Tienda online con fotos de producto, catálogo desde JSON, filtros, buscador, carrito persistente y compra simulada con validación en tiempo real.",tags:["React","React Router","Vite","Context + useReducer"],cat:["react"],feat:true},
  {id:"diagnostico-digital",img:"diagnostico",t:"Diagnóstico digital para pymes",d:"24 preguntas en 6 áreas que dan la madurez digital de una empresa, un gráfico de radar y las 3 prioridades de acción.",tags:["JavaScript","SVG","Transformación digital"],cat:["social"]},
- {id:"revisor-lenguaje-inclusivo",img:"revisor",t:"Revisor de lenguaje inclusivo",d:"Detecta masculinos genéricos en textos en español y propone alternativas que se aplican con un clic.",tags:["Claude Code","JavaScript","Regex Unicode"],cat:["ia","social"]}
+ {id:"verificador-lanzamientos",img:"verificador",t:"Verificador de contenido digital",d:"Panel que revisa enlaces, fechas y UTMs de una campaña digital antes de publicarla, genera el calendario de emails y WhatsApp y mide el embudo. Incluye un script en Node.js para comprobar enlaces desde la terminal.",tags:["JavaScript","Node.js","Automatización","IA"],cat:["ia"]},
+ {id:"revisor-lenguaje-inclusivo",img:"revisor",t:"Revisor de lenguaje inclusivo",d:"Detecta masculinos genéricos en textos en español y propone alternativas que se aplican con un clic.",tags:["JavaScript","Regex Unicode","Igualdad"],cat:["ia","social"]}
 ];
 const FIL=[["todos","Todos"],["ia","IA y automatización"],["react","React"],["social","Herramientas para empresas"]];
 const U="https://leidymt2024.github.io/",G="https://github.com/Leidymt2024/";
@@ -300,7 +314,7 @@ const CMDS={
  "sobre-mi":()=>`Desarrolladora <span class="c">front-end</span> + <span class="p">automatización con IA</span>.\n10 años en administración y RR. HH. antes del código.\nTenerife 🌋 · remoto`,
  proyectos:()=>PROJ.map((p,i)=>`<span class="c">0${i+1}</span> <a href="${U+p.id}/" target="_blank" rel="noopener">${p.t}</a>`).join('\n'),
  stack:()=>`<span class="k">front</span>   React · JavaScript · HTML · CSS · Tailwind · Vite\n<span class="k">ia</span>      Claude Code · ChatGPT · Node.js · APIs REST\n<span class="k">web</span>     WordPress · Elementor · Figma · Git`,
- ia:()=>`1. Defino el problema y el resultado esperado\n2. Encargo el trabajo a <span class="c">Claude Code</span>\n3. Reviso el código y lo pruebo con casos reales\n4. Publico y documento\n<span class="m">La IA acelera; el criterio lo pongo yo.</span>`,
+ ia:()=>`1. Defino el problema y el resultado esperado\n2. Encargo el trabajo a <span class="c">un agente de IA</span>\n3. Reviso el código y lo pruebo con casos reales\n4. Publico y documento\n<span class="m">La IA acelera; el criterio lo pongo yo.</span>`,
  contacto:()=>`Escríbeme desde el <a href="#contacto">formulario de contacto</a>\n<a href="https://www.linkedin.com/in/leidytroconis" target="_blank" rel="noopener">linkedin.com/in/leidytroconis</a>`,
  cv:()=>{setTimeout(pedirCV,400);return 'Mi CV se envía bajo solicitud. Te llevo al formulario… <span class="c">✓</span>'},
  sudo:()=>`<span class="p">Permiso denegado.</span> Pero puedes contratarme 😉`

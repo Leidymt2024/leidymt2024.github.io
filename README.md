@@ -21,7 +21,7 @@ HTML, CSS y JavaScript sin frameworks ni dependencias, en un solo archivo. Publi
 
 | Proyecto | Demo |
 | --- | --- |
-| Verificador de lanzamientos | https://leidymt2024.github.io/verificador-lanzamientos/ |
+| Verificador de contenido digital | https://leidymt2024.github.io/verificador-lanzamientos/ |
 | Sabor Canario · tienda en React | https://leidymt2024.github.io/ecommerce-react/ |
 | Diagnóstico digital para pymes | https://leidymt2024.github.io/diagnostico-digital/ |
 | Revisor de lenguaje inclusivo | https://leidymt2024.github.io/revisor-lenguaje-inclusivo/ |
